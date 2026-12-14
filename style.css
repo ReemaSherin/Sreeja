@@ -1,0 +1,344 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff5fc;
+    color: #694b70;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav h2 {
+    font-family: 'Pacifico', cursive;
+    color: #d66baf;
+}
+
+nav a {
+    text-decoration: none;
+    color: #805c91;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e879b9;
+}
+
+/* Hero */
+.hero {
+    min-height: 90vh;
+    background: linear-gradient(135deg, #ffe0f0, #e7d9ff, #fff0f8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    animation: fadeIn 1.5s ease;
+}
+
+.small-text, .tag {
+    color: #d36eac;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(38px, 7vw, 75px);
+    color: #bb6ab1;
+    margin-top: 15px;
+}
+
+.name {
+    font-size: clamp(35px, 6vw, 65px);
+    color: #8869c8;
+}
+
+.description {
+    margin: 20px auto 30px;
+    max-width: 450px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #e88ac4, #a68ce8);
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px #dca8d5;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px #c99ad8;
+}
+
+.cake {
+    font-size: 85px;
+    margin-top: 35px;
+    animation: bounce 2s infinite;
+}
+
+.decoration {
+    position: absolute;
+    font-size: 35px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.d1 { top: 15%; left: 15%; }
+.d2 { top: 25%; right: 15%; }
+.d3 { bottom: 15%; left: 20%; }
+
+/* About */
+.about {
+    text-align: center;
+    padding: 100px 20px;
+    background: white;
+}
+
+.about h2, section h2 {
+    font-family: 'Pacifico', cursive;
+    color: #a778bd;
+    font-size: clamp(25px, 4vw, 38px);
+    margin: 15px 0;
+}
+
+.about > p:last-child {
+    max-width: 650px;
+    margin: auto;
+    line-height: 2;
+    color: #846c88;
+}
+
+/* Memories */
+.memories {
+    text-align: center;
+    padding: 90px 7%;
+    background: linear-gradient(135deg, #fce4f4, #eee6ff);
+}
+
+.section-description {
+    margin-bottom: 40px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px 12px 22px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(130, 89, 140, 0.15);
+    transition: 0.4s;
+    transform: rotate(-2deg);
+}
+
+.photo-card:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.photo-card:hover {
+    transform: translateY(-12px) rotate(0deg);
+    box-shadow: 0 15px 30px rgba(130, 89, 140, 0.25);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.photo-card p {
+    margin-top: 14px;
+    font-family: 'Pacifico', cursive;
+    color: #bb75b5;
+}
+
+/* Letter */
+.letter-section {
+    padding: 100px 20px;
+    text-align: center;
+    background: #fff8fc;
+}
+
+.letter {
+    max-width: 650px;
+    margin: 35px auto 0;
+    padding: 40px;
+    background: linear-gradient(145deg, #fff, #fff0fa);
+    border: 2px dashed #e7a6d0;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(190, 125, 177, 0.15);
+    text-align: left;
+    line-height: 1.9;
+}
+
+.envelope {
+    font-size: 55px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.letter h3 {
+    color: #cb78b6;
+    font-family: 'Pacifico', cursive;
+    margin: 15px 0;
+}
+
+.letter p {
+    color: #806b84;
+}
+
+/* Surprise */
+.surprise {
+    padding: 90px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #f6d9ef, #e6dcff);
+}
+
+.surprise p {
+    margin: 20px 0;
+}
+
+#surprise-message {
+    display: none;
+    max-width: 500px;
+    margin: 35px auto 0;
+    padding: 30px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #d4b5dd;
+    animation: fadeIn 1s ease;
+}
+
+#surprise-message h2 {
+    color: #dc79b8;
+}
+
+.big-heart {
+    font-size: 65px;
+    margin-top: 15px;
+    animation: heartbeat 1s infinite;
+}
+
+/* Floating hearts */
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    z-index: 200;
+    animation: rise 5s linear forwards;
+}
+
+/* Footer */
+footer {
+    background: #80638d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+footer p {
+    margin-top: 8px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    nav {
+        padding: 15px 5%;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 11px;
+    }
+
+    nav h2 {
+        font-size: 17px;
+    }
+
+    .hero {
+        min-height: 85vh;
+    }
+
+    .letter {
+        padding: 25px;
+    }
+
+    .photo-card img {
+        height: 250px;
+    }
+}
